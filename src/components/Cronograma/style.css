@@ -1,0 +1,74 @@
+#cronograma {
+  background: var(--dark);
+}
+
+.gantt {
+  overflow-x: auto;
+}
+
+.gantt-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+.gantt-header th {
+  padding: 10px 0;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.gantt-header th:first-child {
+  text-align: left;
+  padding-left: 16px;
+  width: 260px;
+}
+
+.gantt-row td {
+  padding: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  vertical-align: middle;
+}
+
+.gantt-row td:first-child {
+  padding: 16px;
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--muted2);
+  white-space: nowrap;
+}
+
+.gantt-cell {
+  height: 40px;
+  position: relative;
+}
+
+.gantt-bar {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 16px;
+  background: rgba(232, 23, 58, 0.25);
+  border-left: 2px solid var(--red);
+  border-radius: 0 2px 2px 0;
+}
+
+.gantt-bar.mob {
+  background: rgba(255, 255, 255, 0.08);
+  border-left-color: rgba(255, 255, 255, 0.2);
+}
+
+.gantt-milestone {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%) rotate(45deg);
+  width: 10px;
+  height: 10px;
+  background: var(--red);
+}

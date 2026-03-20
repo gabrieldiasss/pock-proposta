@@ -1,0 +1,87 @@
+.riscos-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.risco-header-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 100px 140px;
+  background: var(--dark3);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.risco-header-cell {
+  padding: 12px 24px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-right: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.risco-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr 100px 140px;
+  background: var(--dark2);
+  transition: background 0.15s;
+}
+
+.risco-card:hover {
+  background: var(--dark3);
+}
+
+.risco-cell {
+  padding: 20px 24px;
+  border-right: 1px solid rgba(255, 255, 255, 0.04);
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: var(--muted2);
+  text-transform: capitalize;
+}
+
+.risco-cell-title {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 2px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.badge-high {
+  background: rgba(232, 23, 58, 0.15);
+  color: var(--red);
+  border: 1px solid rgba(232, 23, 58, 0.3);
+}
+
+.badge-medium {
+  background: rgba(234, 179, 8, 0.1);
+  color: #eab308;
+  border: 1px solid rgba(234, 179, 8, 0.3);
+}
+
+.badge-low {
+  background: rgba(34, 197, 94, 0.1);
+  color: #22c55e;
+  border: 1px solid rgba(34, 197, 94, 0.3);
+}
+
+@media (max-width: 900px) {
+  .risco-card,
+  .risco-header-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}

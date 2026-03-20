@@ -1,0 +1,95 @@
+#orcamento {
+  background: var(--dark);
+}
+
+.orcamento-layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 48px;
+  align-items: start;
+}
+
+.orcamento-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.orcamento-table thead tr {
+  background: var(--dark2);
+}
+
+.orcamento-table th {
+  padding: 14px 20px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.orcamento-table td {
+  padding: 16px 20px;
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--muted2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.orcamento-table td.fonte {
+  font-family: 'Syne', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--white);
+  letter-spacing: 0.04em;
+}
+
+.orcamento-table td.valor {
+  font-family: 'Syne', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.orcamento-table tr.total-row td {
+  padding-top: 20px;
+  border-top: 2px solid rgba(255, 255, 255, 0.1);
+  border-bottom: none;
+}
+
+.pct-bar-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pct-bar {
+  flex: 1;
+  height: 3px;
+  background: var(--dark3);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.pct-fill {
+  height: 100%;
+  background: var(--red);
+  border-radius: 2px;
+}
+
+.pct-text {
+  font-family: 'Syne', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted2);
+  min-width: 36px;
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .orcamento-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}

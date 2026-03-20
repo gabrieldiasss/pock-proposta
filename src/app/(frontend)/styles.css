@@ -1,0 +1,34 @@
+:root {
+  --red: #e8173a;
+  --red-dark: #b5102c;
+  --black: #0a0a0a;
+  --dark: #111111;
+  --dark2: #1a1a1a;
+  --dark3: #242424;
+  --gray: #2e2e2e;
+  --gray2: #3a3a3a;
+  --muted: #6b6b6b;
+  --muted2: #8a8a8a;
+  --light: #e8e8e8;
+  --white: #f5f5f5;
+  --pure: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+  overflow-x: hidden;
+}

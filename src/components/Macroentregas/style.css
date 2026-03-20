@@ -1,0 +1,100 @@
+.macro-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.macro-table thead tr {
+  background: var(--dark2);
+}
+
+.macro-table th {
+  padding: 14px 20px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.macro-table td {
+  padding: 20px;
+  font-size: 13px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: var(--muted2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  vertical-align: top;
+}
+
+.macro-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.macro-num {
+  font-family: 'Syne', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  color: rgba(232, 23, 58, 0.25);
+  line-height: 1;
+}
+
+.macro-name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+
+.trl-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 40px;
+  padding: 28px 32px;
+  background: var(--dark2);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 4px;
+}
+
+.trl-label {
+  font-family: 'Syne', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  text-transform: uppercase;
+  min-width: 40px;
+}
+
+.trl-badges {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.trl-badge {
+  font-family: 'Syne', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 2px;
+}
+
+.trl-badge.from {
+  background: var(--dark3);
+  color: var(--muted2);
+  border: 1px solid var(--gray2);
+}
+
+.trl-badge.to {
+  background: rgba(232, 23, 58, 0.15);
+  color: var(--red);
+  border: 1px solid rgba(232, 23, 58, 0.3);
+}
+
+.trl-arrow {
+  color: var(--muted);
+  font-size: 16px;
+}

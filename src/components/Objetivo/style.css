@@ -1,0 +1,43 @@
+#objetivo {
+  background: var(--dark);
+}
+
+.objetivo-inner {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.objetivo-number {
+  font-family: 'Syne', sans-serif;
+  font-size: 160px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.04);
+  line-height: 1;
+  letter-spacing: -0.05em;
+  user-select: none;
+}
+
+.objetivo-text {
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 1.7;
+  color: var(--muted2);
+  max-width: 640px;
+}
+
+.objetivo-text strong {
+  color: var(--pure);
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .objetivo-inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .objetivo-number {
+    display: none;
+  }
+}
