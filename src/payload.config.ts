@@ -15,6 +15,7 @@ import { ScopeSection } from './globals/Scope'
 import { RisksSection } from './globals/Risks'
 import { MacroDeliveriesSection } from './globals/MacroDeliveries'
 import { InvestmentSection } from './globals/Investment'
+import { postgresAdapter } from '@payloadcms/db-postgres'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -46,8 +47,10 @@ export default buildConfig({
   typescript: {
     outputFile: path.resolve(dirname, 'payload-types.ts'),
   },
-  db: mongooseAdapter({
-    url: process.env.DATABASE_URL || '',
+  db: postgresAdapter({
+    pool: {
+      connectionString: process.env.DATABASE_URL || '',
+    },
   }),
   sharp,
   plugins: [],
