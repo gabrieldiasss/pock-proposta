@@ -11,7 +11,7 @@ services:
   #   depends_on:
   #     - postgres
   #   env_file:
-  #     - .env
+  #     - .env, mm
 
   postgres:
     image: bitnami/postgresql:latest

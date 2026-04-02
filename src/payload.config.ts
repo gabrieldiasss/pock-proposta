@@ -15,6 +15,7 @@ import { RisksSection } from './globals/Risks'
 import { MacroDeliveriesSection } from './globals/MacroDeliveries'
 import { InvestmentSection } from './globals/Investment'
 import { postgresAdapter } from '@payloadcms/db-postgres'
+import { migrations } from './migrations'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -50,6 +51,7 @@ export default buildConfig({
     pool: {
       connectionString: process.env.DATABASE_URL || '',
     },
+    prodMigrations: migrations,
   }),
   sharp,
   plugins: [],
